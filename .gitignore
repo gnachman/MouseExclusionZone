@@ -1,0 +1,12 @@
+# Swift Package Manager build output
+.build/
+
+# Assembled app bundle
+*.app/
+
+# macOS
+.DS_Store
+
+# Xcode user state (in case the package is opened in Xcode)
+*.xcuserstate
+xcuserdata/
